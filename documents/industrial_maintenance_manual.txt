@@ -1,0 +1,41 @@
+
+INDUSTRIAL MOTOR MAINTENANCE MANUAL
+
+1. Motor Overheating
+
+Motor overheating can occur due to blocked
+ventilation openings, excessive mechanical load,
+or damaged bearings.
+
+Maintenance recommendations:
+- Keep ventilation openings clear.
+- Check the connected mechanical load.
+- Inspect bearings for abnormal noise or heat.
+- Follow manufacturer maintenance instructions.
+
+2. Motor Inspection
+
+Regularly inspect:
+- Motor temperature.
+- Unusual noise.
+- Excessive vibration.
+- Loose mounting bolts.
+- Visible equipment damage.
+
+3. Bearing Maintenance
+
+Bearings should be lubricated according to
+the manufacturer's recommended lubricant
+type and maintenance interval.
+
+Excessive or insufficient lubrication can
+contribute to bearing problems.
+
+4. Electrical Connections
+
+Electrical terminals should be inspected by
+qualified technicians for looseness, corrosion,
+and visible damage.
+
+Always follow approved electrical isolation
+and lockout/tagout procedures.

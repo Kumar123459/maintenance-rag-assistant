@@ -1,0 +1,54 @@
+
+INDUSTRIAL MACHINE SAFETY
+
+1. Before Maintenance
+
+- Notify affected workers.
+- Stop the machine safely.
+- Identify all energy sources.
+- Follow lockout/tagout procedures.
+- Verify safe isolation.
+
+2. During Maintenance
+
+- Only trained personnel should perform
+  maintenance activities.
+- Wear required personal protective equipment.
+- Keep the workplace clean.
+- Follow approved maintenance procedures.
+
+3. After Maintenance
+
+- Remove tools and loose materials.
+- Restore machine guards.
+- Ensure personnel are clear.
+- Follow approved restart procedures.
+
+4. Electrical Safety
+
+Never perform maintenance on energized
+electrical components.
+
+Only qualified and authorized personnel
+should perform electrical maintenance.
+## Questions answerable from the sample documents
+
+1. What are three possible causes of motor overheating?
+2. What should be checked during a routine motor inspection?
+3. How often should motor bearings be lubricated?
+4. Who should inspect electrical terminals?
+5. What safety steps are required before electrical maintenance?
+6. What are possible causes of excessive machine vibration?
+7. What could cause unusual machine noise?
+8. What are possible reasons that a machine does not start?
+9. What should be checked when a sensor reading is incorrect?
+10. What information should be recorded when reporting a fault?
+
+## Questions to test the strict fallback behavior
+
+11. What is the brand and model of the factory's main compressor?
+12. What is the exact replacement cost of the motor?
+13. What is the maintenance supervisor's phone number?
+
+The sample documents do not contain answers to questions 11–13. The assistant should respond:
+"Sorry, I don't have information about that in the available maintenance documents."

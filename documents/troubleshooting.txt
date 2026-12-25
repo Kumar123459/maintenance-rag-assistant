@@ -1,0 +1,49 @@
+
+INDUSTRIAL EQUIPMENT TROUBLESHOOTING
+
+1. Machine Does Not Start
+
+Possible causes:
+- Power supply unavailable.
+- Safety interlock activated.
+- Control system fault.
+
+2. Excessive Vibration
+
+Possible causes:
+- Loose mounting bolts.
+- Shaft misalignment.
+- Worn bearings.
+
+3. Unusual Machine Noise
+
+Possible causes:
+- Bearing wear.
+- Loose components.
+- Contact between moving parts.
+
+4. Incorrect Sensor Reading
+
+Possible causes:
+- Sensor contamination.
+- Physical damage.
+- Loose connections.
+- Calibration issues.
+
+5. Sensor Maintenance
+
+- Inspect the sensor visually.
+- Check electrical connections.
+- Compare readings with documented ranges.
+- Arrange authorized calibration if required.
+
+6. Fault Reporting
+
+Record:
+- Equipment identification.
+- Fault description.
+- Date and time.
+- Operating condition.
+- Alarm code.
+- Inspection findings.
+- Maintenance action taken.
